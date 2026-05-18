@@ -1,0 +1,11 @@
+[project]
+name = "poisoned-documentation-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "azure-identity>=1.17.0",
+    "ipykernel>=7.2.0",
+    "openai>=1.51.0",
+]
